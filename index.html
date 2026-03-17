@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber Infinity Quest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Cyber Infinity Quest</h1>
+    <p>Travel the archipelago, answer cybersecurity questions, and collect all six Infinity Stones.</p>
+  </header>
+
+  <main>
+    <section class="status-panel">
+      <h2>Mission Log</h2>
+      <p id="progress-text">Stones Collected: 0 / 6</p>
+      <div id="stone-tracker" aria-live="polite"></div>
+    </section>
+
+    <section class="map-panel">
+      <h2>Infinity Islands</h2>
+      <div id="world-map" role="list" aria-label="Map of cybersecurity islands"></div>
+    </section>
+
+    <section class="quiz-panel" id="quiz-panel" hidden>
+      <h2 id="quiz-stone-title">Stone Challenge</h2>
+      <p id="quiz-topic"></p>
+      <p id="quiz-question"></p>
+      <div id="quiz-options"></div>
+      <p id="quiz-feedback" aria-live="assertive"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Collect all stones to secure the Cyberverse.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
